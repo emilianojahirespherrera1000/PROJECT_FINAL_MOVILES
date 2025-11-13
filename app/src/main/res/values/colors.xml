@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="primary">#00B56F</color>
+    <color name="primary_dark">#00965F</color>
+    <color name="primary_light">#33C687</color>
+    <color name="fondoClaro">#F5F7FA</color>
+    <!-- Agrega esto en tu colors.xml -->
+    <color name="verdeAlphaFit">#4CAF50</color>  <!-- Verde estándar -->
+    <color name="negroAlphaFit">#000000</color>  <!-- Negro puro -->
+    <!-- Agrega esto en tu colors.xml -->
+    <color name="purple_500">#9C27B0</color>
+
+    <!-- Colores secundarios -->
+    <color name="secondary">#2196F3</color>
+    <color name="secondary_dark">#1976D2</color>
+    <color name="secondary_light">#64B5F6</color>
+
+    <!-- Colores de acento -->
+    <color name="accent">#9C27B0</color>
+    <color name="accent_dark">#7B1FA2</color>
+    <color name="accent_light">#BA68C8</color>
+
+    <!-- Colores de fondo -->
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_elevated">#FAFBFC</color>
+
+    <!-- Colores de texto -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_disabled">#CCCCCC</color>
+
+    <!-- Colores del juego -->
+    <color name="celda_oculta">#E8EAF6</color>
+    <color name="celda_revelada">#FFFFFF</color>
+    <color name="celda_mina">#F44336</color>
+    <color name="celda_bandera">#FF9800</color>
+
+    <!-- Números del buscaminas -->
+    <color name="numero_1">#2196F3</color>
+    <color name="numero_2">#4CAF50</color>
+    <color name="numero_3">#F44336</color>
+    <color name="numero_4">#9C27B0</color>
+    <color name="numero_5">#FF9800</color>
+    <color name="numero_6">#00BCD4</color>
+    <color name="numero_7">#795548</color>
+    <color name="numero_8">#212121</color>
+
+    <!-- Estados -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Colores básicos -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Overlays -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#40FFFFFF</color>
+</resources>

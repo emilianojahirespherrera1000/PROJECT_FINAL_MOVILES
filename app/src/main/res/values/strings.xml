@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MinaMentix</string>
+
+    <!-- Descripciones -->
+    <string name="desc_logo">Logo de MinaMentix</string>
+
+    <!-- Títulos y subtítulos -->
+    <string name="titulo_aprendizaje">Modo Aprendizaje</string>
+    <string name="subtitulo_aprendizaje">Domina estrategias y patrones del Buscaminas</string>
+
+    <!-- Reglas del juego -->
+    <string name="reglas_juego_title">Reglas básicas del Buscaminas</string>
+    <string name="reglas_juego_body">El objetivo es descubrir todas las celdas que no contienen minas. Los números indican cuántas minas hay en las 8 celdas adyacentes. Usa la lógica para deducir ubicaciones seguras y marca las minas con banderas.</string>
+
+    <!-- Preguntas -->
+    <string name="preguntas_title">Estrategias y patrones comunes</string>
+
+    <!-- Botones -->
+    <string name="btn_ejercicio_rapido">Ejercicio Rápido</string>
+    <string name="btn_ver_ejemplo">Ver ejemplo</string>
+    <string name="btn_intentar">Practicar</string>
+    <string name="btn_continuar">Continuar</string>
+    <string name="btn_iniciar">Iniciar</string>
+    <string name="btn_reintentar">Reintentar</string>
+
+    <!-- Mensajes -->
+    <string name="msg_victoria">¡Felicidades! Has completado el tablero</string>
+    <string name="msg_derrota">¡Boom! Has perdido. Inténtalo de nuevo</string>
+    <string name="msg_nueva_partida">¿Iniciar nueva partida?</string>
+
+    <!-- Niveles -->
+    <string name="nivel_facil">Fácil</string>
+    <string name="nivel_medio">Medio</string>
+    <string name="nivel_dificil">Difícil</string>
+
+    <!-- Estadísticas -->
+    <string name="tiempo">Tiempo</string>
+    <string name="minas">Minas</string>
+    <string name="restantes">Restantes</string>
+    <string name="mejor_tiempo">Mejor tiempo</string>
+    <string name="partidas_jugadas">Partidas jugadas</string>
+    <string name="tasa_victoria">Tasa de victoria</string>
+</resources>

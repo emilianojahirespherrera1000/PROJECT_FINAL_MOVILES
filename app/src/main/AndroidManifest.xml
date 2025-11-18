@@ -26,6 +26,8 @@
         <activity android:name=".JuegoActivity" />
         <activity android:name=".AprendizajeActivity" />
         <activity android:name=".ResultadosActivity" />
+        <activity android:name=".MultijugadorActivity" />
+        <activity android:name=".VictoriaMultijugadorActivity" />
 
     </application>
 

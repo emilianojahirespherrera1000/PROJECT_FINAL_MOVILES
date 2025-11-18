@@ -10,6 +10,7 @@ import com.google.android.material.chip.ChipGroup
 class MainActivity : AppCompatActivity() {
 
     private lateinit var btnJugar: MaterialButton
+    private lateinit var btnMultijugador: MaterialButton
     private lateinit var btnAprendizaje: MaterialButton
     private lateinit var btnEstadisticas: MaterialButton
     private lateinit var chipGroupDificultad: ChipGroup
@@ -26,6 +27,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun inicializarVistas() {
         btnJugar = findViewById(R.id.btnJugar)
+        btnMultijugador = findViewById(R.id.btnMultijugador) // NUEVO
         btnAprendizaje = findViewById(R.id.btnAprendizaje)
         btnEstadisticas = findViewById(R.id.btnEstadisticas)
         chipGroupDificultad = findViewById(R.id.chipGroupDificultad)
@@ -49,6 +51,11 @@ class MainActivity : AppCompatActivity() {
             iniciarJuego()
         }
 
+        // NUEVO: Botón Multijugador
+        btnMultijugador.setOnClickListener {
+            iniciarMultijugador()
+        }
+
         // Botón Aprendizaje
         btnAprendizaje.setOnClickListener {
             startActivity(Intent(this, AprendizajeActivity::class.java))
@@ -62,6 +69,15 @@ class MainActivity : AppCompatActivity() {
 
     private fun iniciarJuego() {
         val intent = Intent(this, JuegoActivity::class.java).apply {
+            putExtra("nivel", nivelSeleccionado)
+        }
+        startActivity(intent)
+    }
+
+    // NUEVO: Función para iniciar el modo multijugador
+    private fun iniciarMultijugador() {
+        val intent = Intent(this, MultijugadorActivity::class.java).apply {
+            // Reutilizamos la misma variable de nivel
             putExtra("nivel", nivelSeleccionado)
         }
         startActivity(intent)
